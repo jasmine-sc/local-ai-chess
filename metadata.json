@@ -1,0 +1,6 @@
+{
+  "name": "8-Bit Chess",
+  "description": "An 8-bit retro-styled chess game played against a local Gemma 3 model (via LM Studio) with live move evaluation, hints, and local history persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
